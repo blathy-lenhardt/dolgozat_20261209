@@ -46,6 +46,25 @@ namespace dolgozat_20261209
 			{
 				Console.WriteLine("Ezt még gyakorold!");
 			}
+
+			/* 2. feladat: Írjon programot, ami beolvas egy egész számot, majd addig von ki belőle 5-ött, amíg ötnél kisebb nem lesz az eredmény.
+			 *	Írja ki ezek után a öttelel való maradékos osztását a számnak.
+				Például:
+					Kérek egy egész számot: 16
+					16 = 3 * 5 + 1
+			*/
+			Console.WriteLine("2. feladat");
+			int szam;
+			Console.Write("Kérek egy egész számot: ");
+			szam = Convert.ToInt32(Console.ReadLine());
+			int szamOriginal = szam;
+			int i = 0;
+			while (szam >= 5)
+			{
+				szam -= 5;
+				i++;
+			}
+			Console.WriteLine("{0} = {1} * 5 + {2}", szamOriginal, i, szam);
 		}
 	}
 }
