@@ -73,6 +73,15 @@ namespace dolgozat_20261209
 			{
 				szam3 = Convert.ToInt32(Console.ReadLine());
 			} while (szam3 < -30 || szam3 > 30);
+
+			// 4. feladat: Állítson elő véletlenszerűen 10 egész számot a [-40,60]-ból,
+			//	és írja ki a képernyőre egymás mellé 5 karakternyi helyet lefoglalva a számoknak!
+			Console.WriteLine("4. feladat");
+			for (int j = 0; j < 10; j++)
+			{
+				Console.Write("{0,5}", rnd.Next(-40, 61));
+			}
+			Console.WriteLine();
 		}
 	}
 }
