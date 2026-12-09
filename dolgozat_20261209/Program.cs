@@ -46,7 +46,7 @@ namespace dolgozat_20261209
 			{
 				Console.WriteLine("Ezt még gyakorold!");
 			}
-
+			
 			/* 2. feladat: Írjon programot, ami beolvas egy egész számot, majd addig von ki belőle 5-ött, amíg ötnél kisebb nem lesz az eredmény.
 			 *	Írja ki ezek után a öttelel való maradékos osztását a számnak.
 				Például:
@@ -65,6 +65,14 @@ namespace dolgozat_20261209
 				i++;
 			}
 			Console.WriteLine("{0} = {1} * 5 + {2}", szamOriginal, i, szam);
+
+			// 3. feladat: Készítsen programot, amely addig kér be számokat, amíg -30 és 30 közé nem esik egy szám!
+			Console.WriteLine("3. feladat");
+			int szam3;
+			do
+			{
+				szam3 = Convert.ToInt32(Console.ReadLine());
+			} while (szam3 < -30 || szam3 > 30);
 		}
 	}
 }
