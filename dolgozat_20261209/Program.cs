@@ -82,6 +82,25 @@ namespace dolgozat_20261209
 				Console.Write("{0,5}", rnd.Next(-40, 61));
 			}
 			Console.WriteLine();
+
+			// 5. feladat: Írjon programot, mely beolvas egy pozitív egész számot, és megmondja, hogy tökéletes szám-e! (Ilyen szám pl. a 6, mert 6 = 1 + 2 + 3)
+			Console.Write("5. feladat\nAdjon meg egy pozitív egész számot: ");
+			uint szam5 = Convert.ToUInt32(Console.ReadLine());
+			uint osztokOsszege = 0;
+			for (uint k = 1; k <= (szam5/2);k++)
+			{
+				if (szam5 % k == 0) {
+					osztokOsszege += k;
+				}
+			}
+			if (osztokOsszege == szam5)
+			{
+				Console.WriteLine("A {0} tökéletes szám!", szam5);
+			}
+			else
+			{
+				Console.WriteLine("A {0} nem tökéletes szám!", szam5);
+			}
 		}
 	}
 }
